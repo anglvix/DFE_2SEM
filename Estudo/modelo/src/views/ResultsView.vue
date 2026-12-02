@@ -1,18 +1,33 @@
 <template>
+    <!-- Apresenta os resultados e a mensagem conforme o progresso. -->
     <div class="results">
-        <div class="score">{{ challengeStore.unlockedScore }} pontos</div>
-        <p>Desafios desbloqueados: {{ challengeStore.unlockedCount }}</p>
-        <p v-if="challengeStore.challengeList.length > 0 && challengeStore.unlockedCount === challengeStore.challengeList.length">
+        <div class="score">{{ points }} pontos</div>
+        <p>Desafios desbloqueados: {{ unlocked }}</p>
+        <p v-if="total > 0 && unlocked === total">
             Parabéns! Conseguiste escapar!
         </p>
         <p v-else>Ainda estás preso na sala!</p>
     </div>
 </template>
 
-<script setup>
-import { challenges } from '../stores/challengeStore'
+<script>
+import { useChallengeStore } from '../stores/challengeStore'
 
-const challengeStore = challenges()
+export default {
+    // Obtém os totais através dos getters do store.
+    computed: {
+        points() {
+            return useChallengeStore().getPoints
+        },
+        unlocked() {
+            return useChallengeStore().getUnlocked
+        },
+        total() {
+            // O total de desafios é o tamanho da lista devolvida pelo getter.
+            return useChallengeStore().getChallenges.length
+        }
+    }
+}
 </script>
 
 <style lang="scss" scoped>

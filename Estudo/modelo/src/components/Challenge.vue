@@ -1,35 +1,42 @@
 <template>
+  <!-- Mostra os dados do desafio e alterna o formulário pelo seu estado. -->
   <div class="challenge">
     {{ challenge.name }}
     <p>{{ challenge.points }} pontos</p>
     <div v-if="challenge.unlocked" class="unlocked">Desbloqueado</div>
-    <form v-else @submit.prevent="submitAnswer">
-      <input v-model="enteredCode" type="text" placeholder="Introduza o código" />
-      <button type="submit">Desbloquear</button>
-    </form>
+    <div v-else>
+      <input v-model="code" type="text" placeholder="Introduzir código" />
+      <button @click="validateCode">Validar</button>
+    </div>
   </div>
 </template>
 
-<script setup>
-import { ref } from 'vue'
-import { challenges } from '../stores/challengeStore'
+<script>
+import { useChallengeStore } from '../stores/challengeStore'
 
-const { challenge } = defineProps({
-  challenge: {
-    type: Object,
-    required: true
+export default {
+  // Recebe o objeto completo enviado pela vista de desafios.
+  props: {
+    challenge: {
+      type: Object,
+      required: true
+    }
+  },
+  // Mantém o código digitado local a este cartão.
+  data() {
+    return {
+      code: ''
+    }
+  },
+  // Compara o código e pede ao store para desbloquear o desafio.
+  methods: {
+    validateCode() {
+      if (this.code === String(this.challenge.code)) {
+        useChallengeStore().unlockChallenge(this.challenge.id)
+      } else {
+        alert('Código incorreto.')
+      }
+    }
   }
-})
-
-const challengeStore = challenges()
-const enteredCode = ref('')
-
-function submitAnswer() {
-  if (enteredCode.value !== String(challenge.code)) {
-    window.alert('Código incorreto.')
-    return
-  }
-
-  challengeStore.unlockChallenge(challenge.id)
 }
 </script>

@@ -1,19 +1,31 @@
 <template>
     <div>
         <br><h2>Challenges</h2>
+        <!-- Cria um cartão para cada desafio da store. -->
         <Challenge
-            v-for="challenge in challengeStore.challengeList"
+            v-for="challenge in challenges"
             :key="challenge.id"
             :challenge="challenge"
         />
     </div>
 </template>
 
-<script setup>
+<script>
 import Challenge from '../components/Challenge.vue'
-import { challenges } from '../stores/challengeStore'
+import { useChallengeStore } from '../stores/challengeStore'
 
-const challengeStore = challenges()
+export default {
+    // Regista o componente usado para apresentar cada desafio.
+    components: {
+        Challenge
+    },
+    // Mantém a lista sincronizada com o state partilhado do Pinia.
+    computed: {
+        challenges() {
+            return useChallengeStore().getChallenges
+        }
+    }
+}
 </script>
 
 <style lang="scss" scoped>

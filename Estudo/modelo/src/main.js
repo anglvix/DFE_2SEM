@@ -4,15 +4,11 @@ import { createPinia } from 'pinia'
 import './assets/style.css'
 import App from './App.vue'
 import router from './router'
-import { challenges } from './stores/challengeStore'
 
+// Cria a aplicação Vue e instala Pinia e Vue Router antes da montagem.
 const app = createApp(App)
-const pinia = createPinia()
 
-app.use(pinia)
+app.use(createPinia())
 app.use(router)
-
-const challengeStore = challenges(pinia)
-challengeStore.fetchChallenges()
 
 app.mount('#app')
