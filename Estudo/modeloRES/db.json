@@ -5,7 +5,7 @@
       "name": "O cofre secreto",
       "code": "1234",
       "points": 20,
-      "unlocked": true
+      "unlocked": false
     },
     {
       "id": "2",
@@ -19,7 +19,7 @@
       "name": "O servidor central",
       "code": "9012",
       "points": 50,
-      "unlocked": true
+      "unlocked": false
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
