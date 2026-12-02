@@ -12,14 +12,15 @@
       "name": "A porta digital",
       "code": "5678",
       "points": 30,
-      "unlocked": false
+      "unlocked": true
     },
     {
       "id": "3",
       "name": "O servidor central",
       "code": "9012",
       "points": 50,
-      "unlocked": false
+      "unlocked": true
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

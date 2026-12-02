@@ -1,15 +1,21 @@
 <template>
     <div>
-
+        <Challenge
+            v-for="challenge in challenges.getChallenges"
+            :key="challenge.id"
+            :challenge="challenge"
+        />
     </div>
 </template>
 
 <script>
-    export default {
-        
-    }
+import Challenge from '../components/Challenge.vue'
+import { useChallengeStore } from '../stores/ChallengeStore'
+
+export default {
+  components: { Challenge },
+  data() {
+    return { challenges: useChallengeStore() }
+  }
+}
 </script>
-
-<style lang="scss" scoped>
-
-</style>

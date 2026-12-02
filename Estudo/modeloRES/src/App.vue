@@ -1,5 +1,15 @@
-<script setup>
+<script>
 import { RouterLink, RouterView } from 'vue-router'
+import { useChallengeStore } from './stores/ChallengeStore'
+
+export default {
+  components: { RouterLink, RouterView },
+
+  created() {
+    const challengeStore = useChallengeStore()
+    challengeStore.fetchChallenges()
+  }
+}
 </script>
 
 <template>
