@@ -1,11 +1,15 @@
-<script setup></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
-</template>
+  <header>
+    <div class="wrapper">
+      <nav>
+        <h2> FICHA 12 </h2>
+        <RouterLink to="/">EX1</RouterLink> /
+        <RouterLink to="/EX2">EX2</RouterLink> /
+        <RouterLink to="/EX3">EX3</RouterLink> /
+        <RouterLink to="/EX4">EX4</RouterLink> /
+      </nav>
+    </div>
+  </header>
 
-<style scoped></style>
+  <RouterView />
+</template>

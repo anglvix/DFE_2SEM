@@ -1,0 +1,29 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "Os Maias",
+      "autor": "Eça de Queirós",
+      "obs": "Livro muito bom!"
+    },
+    {
+      "id": "2",
+      "titulo": "Metamorfose",
+      "autor": "Franz Kafka",
+      "obs": "yo"
+    },
+    {
+      "id": "3",
+      "titulo": "Homem em declínio",
+      "autor": "Osamu Dazai",
+      "obs": "Quero morrer"
+    },
+    {
+      "titulo": "Human Acts",
+      "autor": "Han Kang",
+      "obs": "EVEN SADDER",
+      "id": "LGguCz8e8xc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
