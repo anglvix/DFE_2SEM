@@ -13,3 +13,18 @@
 
   <RouterView />
 </template>
+
+<script>
+  import { mapActions } from "pinia"
+  import { useLivrosStore } from "./stores/livros"
+
+  export default{
+    name:"app",
+    methods:{
+      ...mapActions(useLivrosStore, ["loadLivros"])
+    },
+    created(){
+      this.loadLivros()
+    }
+  }
+</script>
