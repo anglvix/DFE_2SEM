@@ -1,14 +1,17 @@
-<script setup></script>
+<script>
+export default {
+  name: 'App',
+}
+</script>
 
 <template>
-  <h1>Teste - 40250183</h1>
+  <!-- Cabeçalho comum às páginas da aplicação. -->
   <header>
     <nav>
-      <router-link to="/">Example</router-link>
+      <router-link to="/curtas">Catálogo de curtas</router-link>
     </nav>
   </header>
 
+  <!-- O router apresenta aqui a página correspondente ao URL atual. -->
   <RouterView />
 </template>
-
-<style scoped></style>

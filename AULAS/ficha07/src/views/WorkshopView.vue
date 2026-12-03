@@ -1,33 +1,4 @@
-<template>
-    <div>
-        <div v-if="workshop">
-            <h2>{{ workshop.titulo }}</h2>
-            <p>Vagas: {{ workshop.vagas }}</p>
-        </div>
-
-        <div v-else>
-            <p>Workshop não encontrado</p>
-        </div>
-
-        <p>
-            <button @click=voltar>
-                Voltar
-            </button>
-        </p>
-
-        <hr/>
-
-        <RouterLink to="/workshops/1">
-        Introdução ao Vue
-        </RouterLink>
-
-        <br/>
-
-        <RouterLink to="/workshops/2">
-        Vue Router
-        </RouterLink>
-    </div>
-</template>
+C
 
 <script>
     import workshops from '../data/workshops'

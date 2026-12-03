@@ -1,4 +1,5 @@
 <template>
+    <!-- Página de exemplo do projeto, não usada pelas rotas atuais. -->
     <div>
         <h1>Exemplo de View</h1>
         <Component />
@@ -6,9 +7,10 @@
 </template>
 
 <script>
-    import { onMounted } from 'vue'
-    import Component from '../components/ComponentExample.vue'
-    import { useExampleStore } from '../stores/StoreExample.js'
+    // Código de demonstração preservado como comentário para referência.
+    /*import { onMounted } from 'vue'*/
+    /*import Component from '../components/ComponentExample.vue'*/
+    /*import { useExampleStore } from '../stores/StoreExample.js'
     const ExampleStore = useExampleStore()
 
     onMounted(async () => {
@@ -20,5 +22,5 @@
         data() {
             return { data: useExampleStore() }
         }
-    }
+    }*/
 </script>

@@ -1,1 +1,43 @@
-{}
+{
+  "curtas": [
+    {
+      "id": "1",
+      "nome": "Maré Alta",
+      "realizador": "Inês Sá",
+      "duracao": 12,
+      "generos": [
+        "Drama",
+        "Aventura"
+      ],
+      "sinopse": "Dois irmãos procuram um barco antes da subida da maré.",
+      "votos": 5,
+      "votada": true
+    },
+    {
+      "id": "2",
+      "nome": "Último Metro",
+      "realizador": "Rui Luz",
+      "duracao": 8,
+      "generos": [
+        "Animação",
+        "Comédia"
+      ],
+      "sinopse": "Uma passageira descobre quem conduz o último metro.",
+      "votos": 8,
+      "votada": true
+    },
+    {
+      "id": "3",
+      "nome": "Luz de Inverno",
+      "realizador": "Ana Vale",
+      "duracao": 15,
+      "generos": [
+        "Drama"
+      ],
+      "sinopse": "Uma fotógrafa regressa à aldeia para revelar um último rolo.",
+      "votos": 3,
+      "votada": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

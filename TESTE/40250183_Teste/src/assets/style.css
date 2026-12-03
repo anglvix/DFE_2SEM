@@ -1,0 +1,21 @@
+/* Aplica box sizing previsível a todos os elementos. */
+* { box-sizing: border-box; }
+/* Estilos base da página. */
+body { margin: 0; background: #f4f1ed; color: #252331; font: 16px/1.45 'Segoe UI', sans-serif; }
+/* Cabeçalho e ligação de navegação. */
+header { background: #292338; color: white; padding: 18px 24px; }
+header strong { display: block; font-size: 22px; }
+header a { color: #efd5ac; }
+/* Área de conteúdo e títulos. */
+main { max-width: 760px; padding: 22px; margin: auto; }
+h1, h2 { margin: 0 0 10px; line-height: 1.15; }
+h1 { font-size: 27px; }
+h2 { font-size: 22px; }
+/* Campo de filtro do catálogo. */
+label { display: block; font-weight: 600; }
+input { width: 100%; padding: 9px 12px; border: 1px solid #97909d; border-radius: 6px; font: inherit; }
+/* Cartões do catálogo e painel de detalhes. */
+article, .detalhe { background: white; border: 1px solid #ddd6cf; border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+article p { margin: 5px 0; }
+/* Botão de ação dos cartões e da ficha. */
+button { margin-top: 8px; background: #664078; color: white; border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer; }

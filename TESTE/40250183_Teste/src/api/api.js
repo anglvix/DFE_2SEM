@@ -79,4 +79,3 @@ async function handleResponse(response) {
   const text = await response.text();
   return text ? JSON.parse(text) : null;
 }
-
